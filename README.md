@@ -1,6 +1,6 @@
 ## Niklas Ekman
 
-Research technician focusing on antibody engineering, currently building programming skills through university coursework and hands-on projects. I’m interested in automation, practical problem solving, and using code to reduce friction in real lab and data workflows.
+Production specialist focusing on antibodies and recombinant proteins, currently building programming skills through open university coursework and hands-on projects. I’m interested in automation, practical problem solving, and using code to reduce friction in real lab and data workflows.
 
 This GitHub is a working space — projects here are driven by things I want to understand better or tools I want to exist. The goal is steady improvement and understanding.
 
